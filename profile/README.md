@@ -2,7 +2,7 @@
 
 # CodeTheCats
 
-**Hackathon team · C# / .NET · Data & web applications**
+**Хакатонная команда · C# / .NET · данные и веб-приложения**
 
 Команда, создающая программные прототипы на хакатонах.
 
@@ -25,14 +25,13 @@
 
 | Участник | Роль |
 | --- | --- |
-| [Колыхалов Дмитрий](https://github.com/ZeroFantom) | Team Lead / Full Stack |
-| Астафьев Кирилл | Frontend |
-| Британский Сергей | Manager |
-| Добряков Артём | Designer |
-| [Соколов Владимир](https://github.com/SokoloVladimir) | Backend / DevOps |
+| [Колыхалов Дмитрий](https://github.com/ZeroFantom) | Руководитель команды и full-stack-разработчик |
+| Астафьев Кирилл | Клиентская разработка |
+| Британский Сергей | Координация проекта |
+| Добряков Артём | Дизайн |
+| [Соколов Владимир](https://github.com/SokoloVladimir) | Серверная разработка и DevOps |
 
 ## Инженерный подход
 
 Сохраняем историю хакатонов, лицензии и авторство каждого участника. Для портфолио развиваем воспроизводимые демонстрации, инструкции, тесты и документацию архитектуры.
 
-**EN** · CodeTheCats is a hackathon team. Topaz focuses on mobile-network measurement data; Amber explores satellite monitoring. These are collaborative prototypes, not production products.
